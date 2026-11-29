@@ -1,0 +1,125 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1069436,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261129",
+  "last_updated": "2026-11-29T08:33:20.133486",
+  "tweet_count": 3,
+  "tweets": [
+    {
+      "id": "2126860868759830666",
+      "text": "Leopold 旗下 Situational Awareness 基于 AI 递归自我改进（RSI）对现货算力租赁价格的预测\n\n即便最终只达到其预测水平的三分之一, $NBIS, $IREN, Sharon AI, Coreweave, SpaceX, 乃至整个 Neocloud 行业的前景都可能发生翻天覆地的变化\n\n- \"我们认为，市场目前正在定价从明年开始现货算力价格将迅速崩塌的预期\"\n\n- \"我们认为, 递归自我改进（RSI）将持续并加速, 从而推动现货算力价格不断上涨\"\n\n- \"现货算力似乎具有对 RSI 的巨大看涨期权价值\"\n\n我并不完全认同他的预测, 但这与我近期对传统存储行业的看法类似: 即便景气周期的持续时间和定价能力只达到预期的一小部分, 投资逻辑依然能够成立",
+      "created_at": "Sun Nov 29 02:08:40 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2126860411782021120",
+          "url": "https://pbs.twimg.com/media/HYQgRqMbwAA_Szi.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2126600942560919834",
+        "text": "I'm playing Pokemon and reading Leopold's 167 page Situational Awareness letter. I found these interesting:\n\n- Identifies Kioxia (285A) as currently of his fund's largest holdings, estimates it trades below 1x 2027 P/E. \n\n- On $SKHY, estimates, it to be roughly 2x 2027 earnings, and can buy back half the company by end-2027.\n\n- \"By the end of 2027, we think $ANT will be run-rating many hundreds of billions of revenue (with $1T+ of combined lab revenue), plausibly approaching $1T on\nits own.\" \n\n- \" In the near future labs will get a better return on logic, memory, and other components than $NVDA, and will bid up their prices to the point that Nvidia cannot secure additional components to produce chips profitably\"\n\n- \"An H100 draws about a kilowatt and has roughly the processing power of a human brain. In the past, it earned about $1-2/hour. As models have become a virtual intern, this has gone to $5-10/hour. As RSI takes hold and we approach superintelligence, we think this goes to $100s/hour+.\" \n\n- \"The asymmetric market setup: the market is the most\nbearish AI since ChatGPT. It is pricing something like a 0.3x-0.6x AI progress year: memory makers at one times next year's earnings, DCs at the value of contracts already signed, hedge funds out. \n\nYou do not have to believe us and our 3x forecast; you only have to believe that 2027 is not the end of AI progress.\" \n\n- The ChatGPT moment for robotics: \"We think we are starting to see signs of life on general robotics models, and the buildout to billions of robots is becoming an increasing focus of our investing.\"",
+        "created_at": "Sat Nov 28 08:55:49 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2126598058473664512",
+            "url": "https://pbs.twimg.com/media/HYMxqr9bsAADvLw.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2126598463739867136",
+            "url": "https://pbs.twimg.com/media/HYMyCRsbMAA4PcB.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1069436,
+          "friends_count": 236,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 146,
+          "favorite_count": 2005,
+          "reply_count": 113,
+          "quote_count": 46
+        }
+      },
+      "stats": {
+        "retweet_count": 31,
+        "favorite_count": 589,
+        "reply_count": 71,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2126907956880941430",
+      "text": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital raise + M&A to grow into $LITE. \n\nI believe Institutions saw a similar vision too, since they financed the company in an oversubscribed round at 57 SEK (+359% from here). \n\nOther institutions like JP Morgan later cited $SIVE as an upcoming CPO player alongside $LITE / $COHR which validated my original research. \n\nBut in terms of the changes: \n\n- Early H1, Sivers was talking about M&A, given their years working alongside likely optical I/O companies such as Lightmatter, Ayar, Celestial, Lightelligence and others.\n\nThese companies grew from small startups into multi-billion dollar hyperscalers suppliers. \n\nI had the assumption Sivers knew prospects like this in mind to this with up and coming private companies. And saw opportunities for Sivers to acquire other component suppliers to capture more ELS + optical engine content. \n\nOr if they were lacking in any aspects, such as single UHP laser capabilities (since Sivers specializes in multiwavelength), they could just acquire it and merge. \n\nSame with pluggable players to immediately designed in with hyperscaler supply chains like acquisitions like Cloud Light + Lumentum, and use their own lasers. \n\nGiven their large equity value + M&A folks joining their board, and a US CEO, $SIVE could have leveraged their valuation to get multiple acquisitions done in parallel:\n\nHowever, nothing has been announced, and wording has become non-committal, so it was a loss in opportunity. \n\n- On US Nasdaq listing (US listing is extremely important for faster scaling + financing): \n\nThe CEO originally stated they would finish listing in the next few quarters. The CFO in the most recent earnings then went out to say that they wouldn't commit to anything (followed by a subsequent crash).  \n\nAnd that they would decide on market conditions after \"readiness\" H1 2027 if they would pursue listing.\n\nThis type of language is very reflexive, since if they have no confidence in pursuing listing, valuations would clearly fall alongside it (alongside the opportunity they had before). \n\n- On CPO:\n\n$SIVE has so many ongoing opportunities from O-Net ELS to others. But somehow recent communication past few months decided to redirect any responses to pluggables to cellular. \n\nThis just creates unnecessary confusion. \n\nEven if Sivers needs higher power requirements to bridge the qualification gaps given industry shifts, they can voice what they're working on, what they need, and economic opportunities. \n\nRather than just avoiding the questions. \n\nA good example management can read for earnings is $SMTC earnings call and how they did disclosures of their roadmap, customers, and economic opportunities with utilization. \n\nSuch as 400mW laser development, hyperscaler engagements, economic value/quarter from capacity.\n\nUS investors tend to be forward looking, not backward looking.  \n\n_\n\nLast year I had the foresight to see photonics as the next wave, and identified $AXTI, $LITE, $AAOI, and others. \n\nI had the correct foresight this year to see the industry  move to CW lasers + silicon photonics with $NVDA trends, and upcoming bottlenecks. \n\nWhich is why I wrote the original thesis on $IQE, $SOI, and on ones like $TSEM. \n\nI placed a directional bet on $SIVE out of every other CW laser company I've identified, in terms of what they can grow into in the future during a bottleneck. \n\nI'm not sure if it's Swedish Tall Poppy Syndrome, but it feels like a self-inflicted move: \n\nManagement decided to cut off expectations one-by-one on whatever that gave them the premiums in the first place. \n\nThat being said, operationally they still have: \n- 100M CW DFB/year expansion Q4 2027 \n- 2 foundry partners (implied to scale to ~200M capacity long term) \n- 70mW/100mW/200mW lasers for pluggables/NPO. \n- 100mW laser arrays (maybe possible 200mW given O-Net 2025 specs, not sure).\n- likely $AEVA (formally unnamed) and other custom orders converting. \n- $JBL, and many other ongoing pluggable engagements.\n- $GFS, WT, and other ways for distribution. \n- Possible customers like $AAPL, and others later past 2028. \n\nJust based on what they have, if they fill up a fraction of utilization, valuations look compelling to me personally. \n\nThis is more likely based on industry dynamics of multisourcing (lightcounting) as well during a bottleneck, since Chinese optical makers are looking for more capacity, US suppliers are looking for more NPO lasers, and leaders like $LITE / $COHR are sold out. \n\nThat doesn't excuse $SIVE management becoming misaligned with Western shareholders. \n\nThey established expectations I invested in them in H1, but walked them back over time, so I'm not going to blindly cheerlead a company.  \n\nAs a disclosure, I hold long positions and this is not advice, just personal thoughts on my thesis. \n\nBut I hope the recent valuation drop is short term pain, was a wakeup call to management. \n\nIn terms of earnings, what is immaterial to me:\n- Current/previous revenue\n- Current/previous financials\n- Current/previous, near-term orders (eg. all space)\n- Cellular, Defense sectors\n\nWhat I'm personally looking for in earnings is future growth oriented:\n- Photonics\n- Economic disclosure of capacity expansion, NPO, pluggables, and CPO. \n- Disclosure of higher range laser development+ ambitions\n- NASDAQ listing commitment, M&A opportunities\n- Upcoming potential orders + capacity commitments \n- Qualification breadth and more depth into describing their engagement potential without naming specifically.\n\nSo I can see capacity -> revenue bridge into H2 2027, and future growth into 2028. \n\nI personally still see the same opportunities in $SIVE, but it requires management to have the same ambition that they had in H1 in terms of where the optical industry is heading. \n\nAnd of course execution. But I hope $SIVE delivers in 2 days, both operationally and with communication\n\nTLDR:\n- Original thesis with CPO + market capture with M&A, NASDAQ listing was walked back by management commentary (but not gone). \n- I'm very happy with $SIVE pluggable TAM expansion, but it should not be the primary focus outside an aggressive NPO/CPO-led expansion strategy (higher optical content/ASPs). \n- Sivers management needs improvement with communication and subsequent execution. \n\n$SIVE still has an opportunity to pursue aggressive market capture during a historic optical bottleneck, but management needs to demonstrate the ambition and execution necessary to realize it.",
+      "created_at": "Sun Nov 29 05:15:47 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126804284100747419",
+        "text": "@aleabitoreddit @shub_mahe Sure communication might be lacking. But that doesn’t change fundamentals of a company. Are you still equally bullish?",
+        "created_at": "Sat Nov 28 22:23:50 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1434924404044095491",
+          "name": "Manro",
+          "screen_name": "WildWildMann",
+          "description": "",
+          "followers_count": 39,
+          "friends_count": 194,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 1,
+          "reply_count": 0,
+          "quote_count": 0
+        }
+      },
+      "stats": {
+        "retweet_count": 28,
+        "favorite_count": 458,
+        "reply_count": 68,
+        "quote_count": 8
+      }
+    },
+    {
+      "id": "2126948381755138312",
+      "text": "People can make fun of the crash across the AI trade all they want. From $AXTI to $AAOI. Or others like Sharon to Kioxia. \n\nHowever: I hold the view that AI is not a speculative bubble.. but the most consequential technology in human existence that doesn't end in 2027. \n\nMy personal thesis is that upstream physical bottlenecks from substrates, lasers, HBM, will capture the most medium-term economic value within the singularity.\n\nWhich... tends to have a longer horizon than 4 months of market activity. \n\nEven in large drawdowns: I still have the same long term fundamental opinion. Cleaning up the timeline also helps with high-signal commentary, given FinX has recently become a hindsight bear cave. \n\nVery excited to see how many of these play out (while keeping a lot of new discoveries in store for 2027). \n\nI think AI and the companies that own the keys to the kingdom will cook",
+      "created_at": "Sun Nov 29 07:56:25 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 299,
+        "reply_count": 45,
+        "quote_count": 6
+      }
+    }
+  ]
+}
