@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1069436,
+    "followers_count": 1069747,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261129",
-  "last_updated": "2026-11-29T08:33:20.133486",
-  "tweet_count": 3,
+  "last_updated": "2026-11-29T17:37:53.020661",
+  "tweet_count": 4,
   "tweets": [
     {
       "id": "2126860868759830666",
@@ -119,6 +119,45 @@
         "favorite_count": 299,
         "reply_count": 45,
         "quote_count": 6
+      }
+    },
+    {
+      "id": "2126973178006347908",
+      "text": "It's disappointing to see so much rage-bait and AI negative sentiment recently... that it's actually making me defend $IREN. \n\nI was an Iren / $CRWV bear for the longest period, but I will defend Iren at $13 and their long-term fundamental trajectory: \n\n- Elevated CDS spreads or distressed convertible bond pricing does not mean impending bankruptcy/default.\n\n- Their actual secured financing do not carry similarly distressed interest rates.\n\n- GS noted there's very few liquid instruments that can be used for hedging broader AI infrastructure risks, so as seen with $CRWV CDS, it could be misinterpreted. \n\n- Similar with $IREN bond pricing, I believe it's overstating actual default or bankruptcy risk, especially during marketwide deleveraging or force selling period.\n\n(disclosure: I do own 2 shares of $IREN, not advice). \n\nFundamentally speaking:\n\n- I actually find $IREN compelling again given their scarce assets (5GW+/land) and counterparties (likely Anthropic + Microsoft, Nvidia). \n\n- Post-Mirantis acqusition improves a lot of criticisms I had on their neocloud pivot (software/orchestration),\n\n- They have the ability to finance during tightening (eg. 90% GPU prepayments). \n\n- H100 and older GPU recontracting pricing has doubled, speaking against depreciation arguments\n\n- Fully contracted ARR targets are $4B+, with $20.3B+ in backlog (~67% of which is investment-grade counterparties). \n\nThey're in a much better spot operationally than they were a year ago before share prices declined.  \n\nI still dislike near-term ATM pressure, yes there's capital tightening while billions in additional funding is needed, but underlying compute economics are improving. \n\nOver a longer horizon, I hope the people long on $IREN from 2025, remember why they invested in the first place.",
+      "created_at": "Sun Nov 29 09:34:57 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126755126345965634",
+        "text": "A good chunk of X says $IREN is going to default/go bankrupt\n\nInteresting",
+        "created_at": "Sat Nov 28 19:08:29 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1431002189384896514",
+          "name": "The Finance Feed - Memes & Markets",
+          "screen_name": "dollar_mara",
+          "description": "Subscribe for $1 to pay for my Ramen Noodles\n\nThe destination for market-moving news, data, announcements and memes\n\n Building a community. Looking to engage",
+          "followers_count": 6631,
+          "friends_count": 2869,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 24,
+          "reply_count": 2,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 69,
+        "favorite_count": 1169,
+        "reply_count": 101,
+        "quote_count": 31
       }
     }
   ]
