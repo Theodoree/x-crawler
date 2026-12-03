@@ -1,0 +1,36 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1069897,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261203",
+  "last_updated": "2026-12-03T11:13:40.081918",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2128384798020534696",
+      "text": "The NSA advises: \"Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\"\n\nPQC Chips and Hardware are going to be a major surprise in the cybersecurity trade now. https://t.co/xJ8uLJZhkZ",
+      "created_at": "Thu Dec 03 07:04:13 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128384010967789568",
+          "url": "https://pbs.twimg.com/media/HYmJ-zdbMAAzA1e.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 33,
+        "favorite_count": 494,
+        "reply_count": 60,
+        "quote_count": 12
+      }
+    }
+  ]
+}
