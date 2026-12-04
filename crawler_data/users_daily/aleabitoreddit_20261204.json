@@ -1,0 +1,36 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070140,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261204",
+  "last_updated": "2026-12-04T07:43:12.713084",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2128711898699059205",
+      "text": "真的很期待 2028 年人形机器人的供应链瓶颈开始显现(现在才 2026 年, 我们还是稍微早了点）\n\n在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标：\"弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000 万台的工厂也在推进中\"\n\n马斯克还赞同了这样一条评论：\"100 万台机器人需要大约 1,400 万个谐波减速器，相当于全球总产量的约 6 倍。\"\n\n如果人形机器人有朝一日真能达到马斯克设想的那个规模，谐波减速器、执行器、精密零部件等环节的供需失衡…\n\n可能会比我们今天在 AI 数据中心领域看到的那些瓶颈,从 ABF 载板、激光器到 HBM,还要夸张。",
+      "created_at": "Fri Dec 04 04:44:00 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128710784868098048",
+          "url": "https://pbs.twimg.com/media/HYqzLjGbIAA3uj1.png"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 54,
+        "favorite_count": 532,
+        "reply_count": 67,
+        "quote_count": 12
+      }
+    }
+  ]
+}
