@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070279,
+    "followers_count": 1070326,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261204",
-  "last_updated": "2026-12-04T17:01:19.679727",
-  "tweet_count": 3,
+  "last_updated": "2026-12-04T23:46:22.278778",
+  "tweet_count": 5,
   "tweets": [
     {
       "id": "2128711898699059205",
@@ -87,6 +87,66 @@
         "favorite_count": 315,
         "reply_count": 39,
         "quote_count": 6
+      }
+    },
+    {
+      "id": "2128974579301589335",
+      "text": "Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.\n\nHe’s also reporting:\n\n- P-256 CURVE has a practical break \n- ECDLP broken\n- Practical path to breaking elliptic curves is coming.\n\nBitcoin apparently didn’t like this news today",
+      "created_at": "Fri Dec 04 22:07:48 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 33,
+        "favorite_count": 588,
+        "reply_count": 66,
+        "quote_count": 12
+      }
+    },
+    {
+      "id": "2128990047374565635",
+      "text": "Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.\n\nTreasury companies like $MSTR are hurting even more\n\nWhat's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg",
+      "created_at": "Fri Dec 04 23:09:16 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128989482271838208",
+          "url": "https://pbs.twimg.com/media/HYuwp31bEAAQuwF.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128974579301589335",
+        "text": "Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.\n\nHe’s also reporting:\n\n- P-256 CURVE has a practical break \n- ECDLP broken\n- Practical path to breaking elliptic curves is coming.\n\nBitcoin apparently didn’t like this news today",
+        "created_at": "Fri Dec 04 22:07:48 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1070326,
+          "friends_count": 241,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 33,
+          "favorite_count": 588,
+          "reply_count": 66,
+          "quote_count": 12
+        }
+      },
+      "stats": {
+        "retweet_count": 14,
+        "favorite_count": 418,
+        "reply_count": 90,
+        "quote_count": 5
       }
     }
   ]
