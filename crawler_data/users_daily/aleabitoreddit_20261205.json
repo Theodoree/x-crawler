@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070499,
+    "followers_count": 1070621,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261205",
-  "last_updated": "2026-12-05T07:16:11.329719",
-  "tweet_count": 1,
+  "last_updated": "2026-12-05T17:00:05.138029",
+  "tweet_count": 2,
   "tweets": [
     {
       "id": "2129003591193252236",
@@ -54,6 +54,27 @@
         "favorite_count": 589,
         "reply_count": 66,
         "quote_count": 15
+      }
+    },
+    {
+      "id": "2129209352020275701",
+      "text": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver ramps for other hyperscalers\n\n“our customers are not very happy,” said Dr. Lin talking about the DSP bottleneck. (Prob Amazon, Microsoft lol).\n\nApparently there’s only 40-50 million units for 1.6T DSP supply in 2027 from a Nomura note.\n\nSo depending on the blend/timeframe, it might be a very material % of the world’s yearly capacity that Google secured.\n\n$NVDA started the trend…. But capacity allocation game theory for upstream optical components like lasers + DSP\n\nIs going to get more heated soon.",
+      "created_at": "Sat Dec 05 13:40:42 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2129209345783300096",
+          "url": "https://pbs.twimg.com/media/HYx4nnPbAAA1pFW.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 461,
+        "reply_count": 45,
+        "quote_count": 10
       }
     }
   ]
