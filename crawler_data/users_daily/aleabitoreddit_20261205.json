@@ -1,0 +1,60 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070499,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261205",
+  "last_updated": "2026-12-05T07:16:11.329719",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2129003591193252236",
+      "text": "OpenAI Frontier Lead Dan Roberts: \"Can confirm we do not have this result\" for a proof of P=BQP\n\nFalse alarm? https://t.co/BxEl4zLdds",
+      "created_at": "Sat Dec 05 00:03:05 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2129003565041799168",
+          "url": "https://pbs.twimg.com/media/HYu9dmPbUAAhfK9.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128974579301589335",
+        "text": "Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.\n\nHe’s also reporting:\n\n- P-256 CURVE has a practical break \n- ECDLP broken\n- Practical path to breaking elliptic curves is coming.\n\nBitcoin apparently didn’t like this news today",
+        "created_at": "Fri Dec 04 22:07:48 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1070499,
+          "friends_count": 241,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 68,
+          "favorite_count": 1212,
+          "reply_count": 109,
+          "quote_count": 17
+        }
+      },
+      "stats": {
+        "retweet_count": 37,
+        "favorite_count": 589,
+        "reply_count": 66,
+        "quote_count": 15
+      }
+    }
+  ]
+}
