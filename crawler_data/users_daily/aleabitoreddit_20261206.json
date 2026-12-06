@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070635,
+    "followers_count": 1070666,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261206",
-  "last_updated": "2026-12-06T07:02:53.226406",
-  "tweet_count": 3,
+  "last_updated": "2026-12-06T16:57:31.602380",
+  "tweet_count": 4,
   "tweets": [
     {
       "id": "2129372046002172398",
@@ -119,6 +119,32 @@
         "favorite_count": 225,
         "reply_count": 42,
         "quote_count": 5
+      }
+    },
+    {
+      "id": "2129570968603656671",
+      "text": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease significantly before 2029”\n\n- “Global shipments of pluggable optical transceivers to reach 166 million units in 2027, led by 800G and 1.6T products.”\n\n(Similar to what $MXL cited at 160-200M units)\n\n- “Pluggable transceivers are expected to remain the dominant architecture in 2027”\n\n- “Growing adoption of CPO and NPO is expected to add to laser demand even as suppliers expand production capacity.”\n\n- “forecasts shipments of 4.3 million NPO optical ports and 3.5 million CPO optical ports in 2027.“ \n\nI have my own nuanced opinions around power classes (eg. SHP lasers likely way past 2029 as bottlenecks evolve)\n\nBut happy to share incremental industry commentary on duration/shipments forecasts",
+      "created_at": "Sun Dec 06 13:37:39 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2129570024541360128",
+          "url": "https://pbs.twimg.com/media/HY3Ap4UbkAA6KuD.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2129570024541265920",
+          "url": "https://pbs.twimg.com/media/HY3Ap4UaIAA4SDf.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 28,
+        "favorite_count": 306,
+        "reply_count": 48,
+        "quote_count": 7
       }
     }
   ]
