@@ -1,0 +1,30 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070587,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261207",
+  "last_updated": "2026-12-07T21:41:03.672417",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2129943157307793810",
+      "text": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), via capacity agreements while TAM is still spare change.\n\nRight now, state of the industry is pretty peaceful: \n\nYole group this month stated \"GaAs settles into a stable, well-supplied niche.\" (not many LTAs being signed or capacity expansions planned)\n\nSome GaAs facilities even getting redirected toward InP, so no real bottleneck here.  \n\nBut just anticipating all the use cases like VCSEL CPO/NPO, or others that Furukawa Electric, Broadcom, Lumentum, Coherent and others are planning that might use Gallium Arsenide substrates past 2028\n\nIt's possible you can just spend a few hundred million and cause ceilings on competitor programs by cornering out laser grade wafer capacity from others. \n\nEg. $AMD securing future supply + capacity expansion plans, then allocating it to laser players for their own supply chain, unintentionally crowds out $NVDA or others. \n\nSo once we start seeing more LTAs here, that might trigger others to secure capacity. \n\nTLDR: \n> ~ few hundred million for entire world's yearly capacity before ASP hikes hit \n> lot of optical programs require it for 2028 onward\n> little capacity expansion planned",
+      "created_at": "Mon Dec 07 14:16:35 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 425,
+        "reply_count": 57,
+        "quote_count": 8
+      }
+    }
+  ]
+}
