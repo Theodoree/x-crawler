@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070587,
+    "followers_count": 1070626,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261207",
-  "last_updated": "2026-12-07T21:41:03.672417",
-  "tweet_count": 1,
+  "last_updated": "2026-12-08T07:31:40.568449",
+  "tweet_count": 2,
   "tweets": [
     {
       "id": "2129943157307793810",
@@ -24,6 +24,27 @@
         "favorite_count": 425,
         "reply_count": 57,
         "quote_count": 8
+      }
+    },
+    {
+      "id": "2130085192387940411",
+      "text": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- HDD, $WDC CEO at UBS:  \"what we're seeing is a demand, a pull coming from our customers... arrangements up to calendar year 2031.\"\n\nDemand visibility is now extending into 2030s for HDD, \"spot prices within a market which is higher than the LTA pricing that we have\". Opportunities for ASP hikes there. \n\n- MLCCs (Samsung Electro-Mechanics, Murata, etc): \"Yageo (2327) and Walsin Technology (2492), have gradually raised quotations for general-purpose MLCCs.\"\n\n- 0603-size MLCCs (motherboards and power circuits) reportedly increased 50%-70% Q/Q, \n- 0402-size MLCCs (consumer devices) increased by 30–50% Q/Q\n\n\"Customers urgently seeking components may have to offer several times the original price\" - UDN\n\nMLCCs go brrr basically \n\n- ABF: everyone knows $AMD, $NVDA, $MRVL, and others going out and trying to secure capacity. 10-15% sequential price hikes expected each quarter from Q4 2026 through Q4 2027 from some analyst notes. \n\n- NAND: some interpretation is recent easing looks more driven by GPU procurement timing constraints + DRAM shortages ->  inventory selling on spot from China (eg. to cover prepayments). \n\nRather than actual demand collapsing. Some channel checks like Phison expects an upward tick in demand again once other equipment becomes available. \n\nI'd personally learn toward Phison nuanced view vs. other forecasts of oversupply. \n\n- CPUs:  $AMD at UBS (expects server CPU revenue to double in 2027 from previous 80% projections)\n\n$INTC CFO at UBS on CPU supply (Supply conditions remain tight through H1 2027, with further improvement in 2028.) Expects server CPU ASP per core to increase slightly again in 2027. \n\n_\n\nTLDR: very asynchronous pricing/demand cycles and scarcity, despite the market increasingly trading AI supply chains as one basket. \n\nI think nuances will be more pronounced as more earnings come out so I'm just chilling",
+      "created_at": "Mon Dec 07 23:40:59 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130081770909642752",
+          "url": "https://pbs.twimg.com/media/HY-SFcGasAAiR3q.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 49,
+        "favorite_count": 528,
+        "reply_count": 53,
+        "quote_count": 7
       }
     }
   ]

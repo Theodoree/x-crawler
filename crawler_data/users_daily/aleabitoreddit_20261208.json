@@ -1,0 +1,36 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070626,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261208",
+  "last_updated": "2026-12-08T07:31:39.759110",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2130112049921589381",
+      "text": "In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  \n\n- \"It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is\"\n\n- \"Some of the people familiar with the matter said it was neither theoretical nor would it require quantum computers to mount an attack\"\n\n- \"The issue appeared to only affect a weaker version of ECC\" (source: NYT)\n\n- \"NSA reached out to OpenAI and Anthropic... to ensure that any further work on the topic be tightly restricted to a small, dedicated team that coordinates closely with the spy agency\"\n\n- \"NSA was weighing restrictions on AI driven cryptography research by AI companies\"\n\n- \"U.S. national security officials are also worried that China may eventually be able to dedicate a reasonable amount of computational power to decrypt, or unlock, troves of encrypted data... that rely on elliptic curve cryptography.\"",
+      "created_at": "Tue Dec 08 01:27:42 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130111482461642752",
+          "url": "https://pbs.twimg.com/media/HY-tG4QbYAATS5-.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 31,
+        "favorite_count": 365,
+        "reply_count": 50,
+        "quote_count": 12
+      }
+    }
+  ]
+}
