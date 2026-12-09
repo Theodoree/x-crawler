@@ -1,0 +1,41 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070643,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261209",
+  "last_updated": "2026-12-09T05:28:33.131959",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2130454177151373720",
+      "text": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI shared an idea earlier this year that it only takes a few hundred million to hold extreme leverage across an entire industry (photonics). \n\nBy controlling Nippon Chemical Industries + Rasa Industries choke points in Japan.\n\n-> high purity red phosphorus (Rasa, NCI)\n-> InP substrates (Sumitomo, JX, AXT\n-> downstream optics ( $LITE, $COHR)\n\nSo glad to see this thought be validated months later, before domestic substitution scales like Vital.\n\nJapan has some really cool companies!",
+      "created_at": "Wed Dec 09 00:07:12 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130454170306306048",
+          "url": "https://pbs.twimg.com/media/HZDkx79bYAAPJbK.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130454170084020224",
+          "url": "https://pbs.twimg.com/media/HZDkx7IbkAAqYHG.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 361,
+        "reply_count": 35,
+        "quote_count": 6
+      }
+    }
+  ]
+}
