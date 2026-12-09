@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070643,
+    "followers_count": 1070651,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261209",
-  "last_updated": "2026-12-09T05:28:33.131959",
-  "tweet_count": 1,
+  "last_updated": "2026-12-09T20:31:09.508335",
+  "tweet_count": 4,
   "tweets": [
     {
       "id": "2130454177151373720",
@@ -35,6 +35,145 @@
         "favorite_count": 361,
         "reply_count": 35,
         "quote_count": 6
+      }
+    },
+    {
+      "id": "2130582881840029932",
+      "text": "Just an observation, I find AI supply chains hilarious that a core part of $SPCX / Elon’s plans around US Solar and orbital DCs\n\nRevolve around some random $350m company out in Germany https://t.co/EzSqvt0moS",
+      "created_at": "Wed Dec 09 08:38:38 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130581698203328512",
+          "url": "https://pbs.twimg.com/media/HZFYxCZboAAlDjL.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2130387112579182788",
+        "text": "China really is incredible!\n\nWe need to step up our game in America in many areas, solar being particularly critical. \n\nTesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the right direction.",
+        "created_at": "Tue Dec 08 19:40:42 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "description": "https://t.co/ZdBx5WABYx",
+          "followers_count": 239237146,
+          "friends_count": 1432,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3912,
+          "favorite_count": 34392,
+          "reply_count": 3959,
+          "quote_count": 714
+        }
+      },
+      "stats": {
+        "retweet_count": 26,
+        "favorite_count": 575,
+        "reply_count": 73,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2130597445302366566",
+      "text": "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.\n\nGiven a lot of overlapping demand cycles over next few years.\n\nA newer example I’m seeing is an emerging architectural path to push 400mW - 800mW+ with lower laser ranges.\n\nLike 100mW+ SOA as a $LITE $COHR UHP single emitter workaround.\n\nI think hyperscalers aren’t too happy about the bottlenecks $NVDA caused into 2030 so they’re working on alternatives:\n\nEg. one example is $AEVA + OE players (hyperscaler development) on SOA amplifiers to reach 600mW+\n\nEg. Innolume 100mW -> SOA -> 850mW\n\nEg. Sumitomo Electric ~100mW -> SOA -> 400mW\n\nFor capacity allocation, there’s overlapping competition on things like pluggables too. Like CIG panic buying capacity from random 70mW-100mW T3 laser suppliers.\n\nOr integrated NPO programs using 100mW-200mW.\n\nNot saying it’s going to a major volume driver, but demand for lower ranges might materially increase past previous expectations given a lot of overlapping architectural cycles.\n\nAnd there’s a lot market capture opportunity for Sivers whether it’s single emitter lasers, dfb-SOA, or multi wavelength arrays.\n\nTLDR: \n- multiple demand cycles overlapping\n- industry wide laser bottleneck\n- sivers coming online with a lot of capacity\n- I’m giving them time to cook.",
+      "created_at": "Wed Dec 09 09:36:30 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130585719475245113",
+        "text": "@aleabitoreddit We need something similar to happen in other AI supply chains regarding a $400m company out in Sweden...",
+        "created_at": "Wed Dec 09 08:49:54 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "4828964777",
+          "name": "James",
+          "screen_name": "JClaydog",
+          "description": "",
+          "followers_count": 96,
+          "friends_count": 344,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 12,
+          "reply_count": 2,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 430,
+        "reply_count": 39,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2130647132386537603",
+      "text": "This is going to the Serenity HALL OF FAME alongside $AXTI\n\nWith reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum\n\n3 days later… Ahhhhhhh!!!! \n\nI was going to save space bottleneck ideas for 2027 but decided to share 1-2 early.\n\nAnd it’s already turning out golden",
+      "created_at": "Wed Dec 09 12:53:56 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130647119992422400",
+          "url": "https://pbs.twimg.com/media/HZGURFjbgAArbNO.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130647119975665664",
+          "url": "https://pbs.twimg.com/media/HZGURFfb0AAXSch.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130647119971352576",
+          "url": "https://pbs.twimg.com/media/HZGURFeaAAAj3sy.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2130642522615771301",
+        "text": "@aleabitoreddit 의 훌륭한 안목\n\n그가 $ATEX 가 인수될 가능성이 높다고 했는데.\n\n실제로 그렇게 됨.\n\n블룸버그가 스페이스X가 ATEX 인수를 검토 중이라고 보도했음.\n\n우주 태양광 분야는 잠재적인 병목.\n\n참고로 로켓랩은 세계 최고의 우주태양광 패널 생산 기업임.\n\n$RKLB",
+        "created_at": "Wed Dec 09 12:35:37 +0000 2026",
+        "lang": "ko",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1746030652708048896",
+          "name": "로켓슬라",
+          "screen_name": "Rocketesla_KR",
+          "description": "감정적 반응 아래의 구조를 읽는 투자자.\n$RKLB $TSLA $PLTR $SPCX\n대한민국 유사투자자문업등록 계정.\n구독 아티클 및 피드 알람 채널은 아래 참고",
+          "followers_count": 39333,
+          "friends_count": 767,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3,
+          "favorite_count": 39,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 16,
+        "favorite_count": 574,
+        "reply_count": 48,
+        "quote_count": 5
       }
     }
   ]
