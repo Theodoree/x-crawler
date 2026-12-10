@@ -1,0 +1,72 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070778,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261210",
+  "last_updated": "2026-12-10T09:21:17.304002",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2130841997556720071",
+      "text": "$AAOI at TMT conference:\n\n- “In my 30 years at AOI, I have not seen a chasm in terms of the viewpoint of the investment community relative to our industry\n\nThere's a giant disconnect there… the last 10 days, I've sat down with customers who are saying, \"Build, build. We need more.\" And I come to a conference and they say, \"Wow, why are you guys building?\" \n\nSo, it's going to be interesting how that plays out. Sentiment will have to converge, right? Sooner or later.”\n\n- “I think the situation with DSPs is not a situation of sort of global overall shortage.”\n\n“We had an example in the Q4, where one of our customers changed their demand. they decided to pull 1.6T in earlier”\n\n- “The agreements do have take-or-pay provisions” for the recent hyperscaler agreements\n\n- “The newer architectures that are being utilized… It is about 10x the number of optics”\n\n- “we'll see significant revenue, I think, in early 2028” (for CPO/NPO)\n\n- “The production quantity probably lags by two or three months behind that capacity number.”\n\n- “let us say you 10x the number of lasers, and then some of that goes to a laser that is 6x as big, it is an enormous amount of additional capacity”\n\nI don’t think $AAOI quite understands its capital allocation and financing with endless ATMs that’s infuriated investors.\n\nThat being said, underlying operational demand is always insane with AOI and photonics.\n\nAlways nice to understand more nuances and perspectives from these types of conference Q&As.",
+      "created_at": "Thu Dec 10 01:48:16 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130841990539747329",
+          "url": "https://pbs.twimg.com/media/HZJFgC6boAEa7uE.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130841990606794752",
+          "url": "https://pbs.twimg.com/media/HZJFgDKasAAspAx.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 28,
+        "favorite_count": 490,
+        "reply_count": 48,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2130869030210986467",
+      "text": "$KEYS から $MU まで、いろんなブースのノベルティ集めが楽しいw\n\nSEMICON Japanで日本の友達にも会えて嬉しい！ https://t.co/yushXsQ4Mb",
+      "created_at": "Thu Dec 10 03:35:41 +0000 2026",
+      "lang": "ja",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130868997260562432",
+          "url": "https://pbs.twimg.com/media/HZJeECyb0AATS8x.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130868997294010368",
+          "url": "https://pbs.twimg.com/media/HZJeEC6aMAAU5g7.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2130868997239574528",
+          "url": "https://pbs.twimg.com/media/HZJeECtbkAAdEI9.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 13,
+        "favorite_count": 434,
+        "reply_count": 29,
+        "quote_count": 5
+      }
+    }
+  ]
+}
