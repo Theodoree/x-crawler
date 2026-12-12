@@ -1,0 +1,93 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070828,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261212",
+  "last_updated": "2026-12-12T10:57:47.893376",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2131565766101307670",
+      "text": "OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date.\n\nAlso just now, OpenAI signaled H1 2027 IPO following $ANT per BI.\n\nMaybe Astra sees market conditions favorable entering next year? https://t.co/QfXYkd3f0w",
+      "created_at": "Sat Dec 12 01:44:15 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2131565753749188608",
+          "url": "https://pbs.twimg.com/media/HZTXwm-bsAAorSw.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2131565753749131264",
+          "url": "https://pbs.twimg.com/media/HZTXwm-a0AALV6T.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 37,
+        "favorite_count": 843,
+        "reply_count": 74,
+        "quote_count": 17
+      }
+    },
+    {
+      "id": "2131604098348900376",
+      "text": "フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。\n\n以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHighlandersのヒューマノイドを見て、その思いがさらに強まりました。\n\n日本のヒューマノイド産業には大きな可能性を感じています！ https://t.co/WfCdvvKCcO",
+      "created_at": "Sat Dec 12 04:16:34 +0000 2026",
+      "lang": "ja",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2131604085325570048",
+          "url": "https://pbs.twimg.com/media/HZT6nzOaIAA5qL6.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2131273987204546849",
+        "text": "Highlandersの国産ヒューマノイド https://t.co/issf1eEOEA",
+        "created_at": "Fri Dec 11 06:24:50 +0000 2026",
+        "lang": "ja",
+        "media": [
+          {
+            "type": "video",
+            "id": "2131273962734891008",
+            "url": "https://video.twimg.com/amplify_video/2131273962734891008/vid/avc1/720x1280/8I28t72s0j7rQ4HT.mp4?tag=29",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1726008617739190272",
+          "name": "Rikuo",
+          "screen_name": "riku720720",
+          "description": "'04 / toC Founder",
+          "followers_count": 11557,
+          "friends_count": 1686,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 49,
+          "favorite_count": 396,
+          "reply_count": 22,
+          "quote_count": 25
+        }
+      },
+      "stats": {
+        "retweet_count": 50,
+        "favorite_count": 599,
+        "reply_count": 46,
+        "quote_count": 14
+      }
+    }
+  ]
+}
