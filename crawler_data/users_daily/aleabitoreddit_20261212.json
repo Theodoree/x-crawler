@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070828,
+    "followers_count": 1070873,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261212",
-  "last_updated": "2026-12-12T10:57:47.893376",
-  "tweet_count": 2,
+  "last_updated": "2026-12-13T02:43:57.447827",
+  "tweet_count": 4,
   "tweets": [
     {
       "id": "2131565766101307670",
@@ -87,6 +87,72 @@
         "favorite_count": 599,
         "reply_count": 46,
         "quote_count": 14
+      }
+    },
+    {
+      "id": "2131707875428831390",
+      "text": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into the Golden Era of Bottlenecks as the richest companies in the world fight over the same limited components...\n\nthat start to converge across compute buildouts, space, physical AI, to medical discovery.",
+      "created_at": "Sat Dec 12 11:08:57 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2131701186042716160",
+          "url": "https://pbs.twimg.com/media/HZVS7zla4AA-79I.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2131183143814357063",
+        "text": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc)\n- Google pursuing memory LTAs into 2035.\n- Existing hyperscaler LTAs into 2030 w/ Micron + Samsung Electronics, with price floors.  \n- Apple looking for multi-year DRAM agreement for 4-5Y with Samsung Electronics just last month\n\nIt doesn't look anyone is actually confident about future supply (and subsequent prices normalizing); Chinese big tech and Apple procurement patterns speak wonders here despite all the narratives flying around.\n\nRegardless, even if gross margins moderate, I'd expect duration of high earnings to matter more to memory makers on the longer horizon. \n\nValuations dropping tend to make their buybacks more impactful. \n\nElon: \"The PE ratios of memory makers suggest that [RAM price will fall] will happen, but the market is often wrong\"",
+        "created_at": "Fri Dec 11 00:23:51 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2131175597020004352",
+            "url": "https://pbs.twimg.com/media/HZN06f5bwAAM3yi.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1070873,
+          "friends_count": 246,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 103,
+          "favorite_count": 1265,
+          "reply_count": 80,
+          "quote_count": 18
+        }
+      },
+      "stats": {
+        "retweet_count": 71,
+        "favorite_count": 1089,
+        "reply_count": 93,
+        "quote_count": 32
+      }
+    },
+    {
+      "id": "2131739085182235127",
+      "text": "All right time to do some crowdsourcing for research:\n\n- What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc)\n\n- What public company do you think markets don’t know about yet? \n\nJust curious, some of my followers are really smart!",
+      "created_at": "Sat Dec 12 13:12:58 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 11,
+        "favorite_count": 447,
+        "reply_count": 184,
+        "quote_count": 4
       }
     }
   ]
