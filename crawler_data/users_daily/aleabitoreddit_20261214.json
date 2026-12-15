@@ -1,0 +1,75 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070952,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261214",
+  "last_updated": "2026-12-15T04:52:35.889103",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2132387979599712460",
+      "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). \n\nYour upstream bottlenecks dynamics are slightly different though: \n\n- Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up.\n\nHumanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). \n\nOr VLAs apparently getting cooked recently and affecting some private companies. \n\nWhile substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. \n\n- Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK.\n\nI've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. \n\nSince they told me medicine was collaborative and medical field would be pissed off at your frontier labs. \n\nBut lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. \n\nLot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates).",
+      "created_at": "Mon Dec 14 08:11:26 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2131775689691210044",
+        "text": "@aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+        "created_at": "Sat Dec 12 15:38:25 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1777317958861373440",
+          "name": "Jenny",
+          "screen_name": "vikeanhk",
+          "description": "",
+          "followers_count": 46,
+          "friends_count": 138,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 20,
+          "reply_count": 2,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 55,
+        "favorite_count": 896,
+        "reply_count": 77,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2132475146422391275",
+      "text": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.\n\nViasat also has an additional $1B in satellite purchase options. \n\nCool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there https://t.co/ZtmdOHvGX8",
+      "created_at": "Mon Dec 14 13:57:49 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2132475139686367232",
+          "url": "https://pbs.twimg.com/media/HZgS11lbgAAzNc_.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 42,
+        "favorite_count": 679,
+        "reply_count": 55,
+        "quote_count": 11
+      }
+    }
+  ]
+}
