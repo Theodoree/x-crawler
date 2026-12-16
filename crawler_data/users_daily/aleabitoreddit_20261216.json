@@ -1,0 +1,214 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070837,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261216",
+  "last_updated": "2026-12-16T12:17:39.198397",
+  "tweet_count": 5,
+  "tweets": [
+    {
+      "id": "2133074211463913858",
+      "text": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed.\n\nSpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering.\n\nPhysical AI supply chains have shown signs of recovery, as seen with Agility, Taiwanese/Korean component suppliers, while the most interesting companies are still private.\n\nBut vast majority of the market as seen with bigger names from Netflix/Uber have seen multi-month selling, digital assets/certain fintech have seen a crash, compute buildout supply chains has been a disaster to watch.\n\n$NVDA collapsing 50% in the past 2 months this is pretty crazy, with some of their supply chains going down more\n\nYear end dynamics certainly accelerates selloffs from certain higher beta losers with tax harvesting. \n\nSubstantial parts of it feels like short term basket narrative trading + capitulation + deleveraging, over fundamental growth (with real risks involved, such as self-fulfilling issues with financing) \n\nSlap microfilm, cybersecurity onto Kodak and it gets added to the post quantum cryptography narrative.\n\nSlap “compute buildout” onto any stock that’s adjacent and you see further selling despite further acceleration.\n\nMarket is kinda swing trader + turn your brain off narrative trade heaven since nuances are going to be missed.\n\nBut in terms of underlying demand curves for next few years despite valuation collapse: \n\nI’d argue photonics still remains #1, largely dependent on how they finance growth.\n\nLong term robotics and space is where the future is heading.",
+      "created_at": "Wed Dec 16 05:38:17 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2132853475994165626",
+        "text": "This is one of the worst markets that I can remember. Every asset is going down concurrently, save discount retailers. Good news is ignored, bad news is magnified, and every rally is sold off immediately.\n\nDon’t really see any opportunities to make money.",
+        "created_at": "Tue Dec 15 15:01:09 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1123598509146378240",
+          "name": "Degenerate Speculator",
+          "screen_name": "tradeoilstocks",
+          "description": "My screen is usually red",
+          "followers_count": 9530,
+          "friends_count": 92,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 12,
+          "favorite_count": 440,
+          "reply_count": 72,
+          "quote_count": 7
+        }
+      },
+      "stats": {
+        "retweet_count": 19,
+        "favorite_count": 313,
+        "reply_count": 40,
+        "quote_count": 9
+      }
+    },
+    {
+      "id": "2133094156968874102",
+      "text": "Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in this environment. \n\nAOI is a $2.8B company with: \n\n- $1.5B minimum 800G minimum comment for 2027 alone\n- $700m laser commitments for 2028-2029 (CPO/NPO)\n- $1B-$1.5B in new 1.6T LTAs\n- $10B+ in 4 year demand forecasted from 1 hyperscaler alone\n\nFrom just 1-2 quarters (with likely more coming). \n\nAs of December, customers were pressuring AOI to expand capacity faster. With additional tailwinds, like potential restrictions on 3.2T+ on Innolight / Eoptolink / Chinese companies that should give premiums to Western supply chains. \n\nThe underlying demand for optics and margin expansions looks  riduclous on paper, relative to valuations\n\nAnd it's a great read through on all the lasers, InP substrates, TIAs, DSPs, needed for all that transceiver fulfillment. \n\nBut compared to Coherent being financed through their own cash flow / $NVDA private placements / customer prepayments.  \n\nLumentum being financed $NVDA private placements / hyperscalers paying for capacity expansion / prepayments.  \n\nIt's frankly disappointing to look at AOI and see them transferring expansion risks to public markets, by repeatedly diluting -> running ATM offerings.\n\nEven AOI relies on prepayments to secure upstream component supply; but can't get them for their own laser/transceiver expansion. \n\nI think companies like $NBIS that moved to 100%+ capex prepayments starting Q3; companies like $COHR (with customer prepayments); certain laser suppliers (with customer equity investments for expansion); got this right. \n\nHow AI companies finance growth is going to be extremely selective moving forward in 2027 and it will probably be a large part of how public markets value companies (along with who the counterparty demand are coming from eg. hyperscalers).",
+      "created_at": "Wed Dec 16 06:57:32 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2133085214913990762",
+        "text": "@aleabitoreddit @GalV19634050 aaoi $10 stock",
+        "created_at": "Wed Dec 16 06:22:00 +0000 2026",
+        "lang": "pt",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "769537694401695744",
+          "name": "jian",
+          "screen_name": "Jianc_c",
+          "description": "ing",
+          "followers_count": 75,
+          "friends_count": 290,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 3,
+          "reply_count": 1,
+          "quote_count": 0
+        }
+      },
+      "stats": {
+        "retweet_count": 23,
+        "favorite_count": 454,
+        "reply_count": 58,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2133108103407362424",
+      "text": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: \n\n- We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with ceramics. \n\nWith players like RF Materials (327260) in KR that was speculated to be sole source to $LITE; heavily exposed to this sector.  RF also cited rising material costs, so you can go upstream further. \n\n- $TSM 10% mature node price hikes recently (Powerchip also following suit for 2027).  \n\n- MLCC pricing increase per Murata (Nikkei today), getting hiked further via distributors. \n\n- Glass cloth up 12-14% M/M (shortages across the board) for certain types. \n\n- Memory packaging substrates getting hiked further (eg. 15% for DDR5) despite certain DRAM spot declining. \n\n- And related ABF adjacent discussions into 2032 now (5Y from 2028), moreso demand visibility but they're also getting price hiked into 2027. \n\n- If you look at traditional PCB price hikes for some Taiwanese suppliers it's looks very silly. \n\nSo we'll likely see a divergence in certain components acceleration despite the overall selloff. \n\nWhen you're seeing LTAs in 2032 for ABF, LTAs into 2030 for UHP lasers, LTAs extending into 2035 for certain memory types; and then the look at the components used for them, implied durability of demand for those also gets extended (eg. InP substrates)\n\nOf course some bottlenecks ease over time, so capacity expansion dynamics are really nuanced. \n\nBut for ones that are hard to substitute out, I don't quite think it's all over in 2027 like what markets are indiscriminately pricing in now.\n\nAnd of course there's going to be newfound demand for stuff like GaAs substrates for certain VCSEL in 2028; glass substrates past 2028; and new supply chain bottlenecks emerge like maybe SOA idk. \n\nBut I expect nuances for more established ones will pronounced as certain earnings continue to accelerate.",
+      "created_at": "Wed Dec 16 07:52:57 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133102329138405376",
+          "url": "https://pbs.twimg.com/media/HZpNREXaYAAmzRn.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2133074211463913858",
+        "text": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed.\n\nSpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering.\n\nPhysical AI supply chains have shown signs of recovery, as seen with Agility, Taiwanese/Korean component suppliers, while the most interesting companies are still private.\n\nBut vast majority of the market as seen with bigger names from Netflix/Uber have seen multi-month selling, digital assets/certain fintech have seen a crash, compute buildout supply chains has been a disaster to watch.\n\n$NVDA collapsing 50% in the past 2 months this is pretty crazy, with some of their supply chains going down more\n\nYear end dynamics certainly accelerates selloffs from certain higher beta losers with tax harvesting. \n\nSubstantial parts of it feels like short term basket narrative trading + capitulation + deleveraging, over fundamental growth (with real risks involved, such as self-fulfilling issues with financing) \n\nSlap microfilm, cybersecurity onto Kodak and it gets added to the post quantum cryptography narrative.\n\nSlap “compute buildout” onto any stock that’s adjacent and you see further selling despite further acceleration.\n\nMarket is kinda swing trader + turn your brain off narrative trade heaven since nuances are going to be missed.\n\nBut in terms of underlying demand curves for next few years despite valuation collapse: \n\nI’d argue photonics still remains #1, largely dependent on how they finance growth.\n\nLong term robotics and space is where the future is heading.",
+        "created_at": "Wed Dec 16 05:38:17 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1070837,
+          "friends_count": 246,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 19,
+          "favorite_count": 313,
+          "reply_count": 40,
+          "quote_count": 9
+        }
+      },
+      "stats": {
+        "retweet_count": 11,
+        "favorite_count": 211,
+        "reply_count": 33,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2133115598767014310",
+      "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+      "created_at": "Wed Dec 16 08:22:44 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133114119717031936",
+          "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2133114278819586048",
+          "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 341,
+        "reply_count": 37,
+        "quote_count": 14
+      }
+    },
+    {
+      "id": "2133165183002648984",
+      "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL + $LITE. \n\nOmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June):\n\nCombines TIAs, drivers + CW lasers into one company.\n\n$STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue):\n\nCombines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. \n\nThe hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink)\n\nSince $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). \n\nAnd that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). \n\n_\n\nAlso for the people saying $LITE / $COHR is now competing with $STM:\n\n$LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. \n\nLower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. \n\nTLDR:\n\n- Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. \n\n- Hyperscalers multi-source so this would likely be a growing trend for other suppliers \n\n- Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion).",
+      "created_at": "Wed Dec 16 11:39:46 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2133115598767014310",
+        "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+        "created_at": "Wed Dec 16 08:22:44 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2133114119717031936",
+            "url": "https://pbs.twimg.com/media/HZpX_XsakAAHvTt.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133114278819586048",
+            "url": "https://pbs.twimg.com/media/HZpYIoZa4AALRaL.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+          "followers_count": 1070837,
+          "friends_count": 246,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 22,
+          "favorite_count": 341,
+          "reply_count": 37,
+          "quote_count": 14
+        }
+      },
+      "stats": {
+        "retweet_count": 8,
+        "favorite_count": 123,
+        "reply_count": 11,
+        "quote_count": 5
+      }
+    }
+  ]
+}
