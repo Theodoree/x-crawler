@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070837,
+    "followers_count": 1070822,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261216",
-  "last_updated": "2026-12-16T12:17:39.198397",
-  "tweet_count": 5,
+  "last_updated": "2026-12-16T21:38:36.236667",
+  "tweet_count": 8,
   "tweets": [
     {
       "id": "2133074211463913858",
@@ -208,6 +208,74 @@
         "favorite_count": 123,
         "reply_count": 11,
         "quote_count": 5
+      }
+    },
+    {
+      "id": "2133194978893722015",
+      "text": "LOL $JBL: FY27 AI-related revenue growth from +54% -&gt; +92%\n\nUnholy guidance for their supply chain, where's the supposed AI slowdown? https://t.co/HZjzjR0osd",
+      "created_at": "Wed Dec 16 13:38:10 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133194948657008640",
+          "url": "https://pbs.twimg.com/media/HZqhgO9b0AAZAj0.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 29,
+        "favorite_count": 446,
+        "reply_count": 41,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2133222552076243411",
+      "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+      "created_at": "Wed Dec 16 15:27:44 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133222546002845696",
+          "url": "https://pbs.twimg.com/media/HZq6mnFaoAAn9NX.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2133222545986072576",
+          "url": "https://pbs.twimg.com/media/HZq6mnBasAA4b0V.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 34,
+        "favorite_count": 363,
+        "reply_count": 30,
+        "quote_count": 10
+      }
+    },
+    {
+      "id": "2133242861177200915",
+      "text": "$GOOGL just unveiled Gemini Titanium today for cyberdefense. \n\nThink we'll see a lot more domain specific frontier models emerge as seen with Titanium. \n\nBut nice to see Google team cooking vs. $ANT and OpenAI lately. https://t.co/sY09PPxEEz",
+      "created_at": "Wed Dec 16 16:48:26 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133241631214333952",
+          "url": "https://pbs.twimg.com/media/HZrL9hCa8AAypOJ.png"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 39,
+        "favorite_count": 632,
+        "reply_count": 34,
+        "quote_count": 4
       }
     }
   ]
