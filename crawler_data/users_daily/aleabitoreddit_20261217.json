@@ -1,0 +1,51 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070797,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261217",
+  "last_updated": "2026-12-17T09:33:02.627395",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2133392561670848787",
+      "text": "TIL I'm the 195th most followed person on X at 1.07M followers! \n\nSurprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately...\n\n对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ https://t.co/v9WEjDEJ8E",
+      "created_at": "Thu Dec 17 02:43:17 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133386298274770944",
+          "url": "https://pbs.twimg.com/media/HZtPiP1acAAxscY.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 354,
+        "reply_count": 84,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2133403101831004532",
+      "text": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$MRVL - $139.77B\n$INTC - $285.15B\n$AMD - $752.71B\n$NVDA - $2.97T\n\nNetworking equipment: \nDrayTe (6216) - $50.8M\nAEWIN (3564) - $110.7M\nCASwell (6416) - $325.8M\nD-Link (2332) - $334.4M\nLanner Electronics (6245) - $527.1M\nZyxel (3704) - $549.3M\nSercomm (5388) - $671M\nArcadyan (3596) - $968.7M\nWistron (6285) $3.40B\nAccton (2345) - $28.71B\n$FTNT - $127.94B\n$ANET - $257.87B\n$CSCO - $473.69B\n\nSource: Trendforce. I personally prefer high-beta, so these are the ones I enjoy researching more: \n\n- AEWIN ($111M) - enterprise cybersecurity\n- Zyxel ($549M) - actively deploying PQC solutions.\n- CASwell ($326M) - security appliance replacement\n- Lanner ($527M) -  hardware network upgrades\n\n(don't own them, NFA), just sharing an interesting consolidated view on where to look",
+      "created_at": "Thu Dec 17 03:25:10 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 307,
+        "reply_count": 42,
+        "quote_count": 3
+      }
+    }
+  ]
+}
