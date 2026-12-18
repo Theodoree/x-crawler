@@ -1,0 +1,65 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
+    "followers_count": 1070841,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261218",
+  "last_updated": "2026-12-18T07:59:13.428370",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2133777518586921295",
+      "text": "Anduril is now reportedly targeting a $105B+ valuation for a Q1 2027 fundraising round (source: BI).\n\nGoing up ~1,000x+ from $88m seed valuation in 2017 -> $105B-$120B is kinda nutty ngl. \n\nKinda feels like the $SPCX of the defense sector rn... judging by how many people want exposure to Anduril.",
+      "created_at": "Fri Dec 18 04:12:58 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133775849992400896",
+          "url": "https://pbs.twimg.com/media/HZyx1JEasAAHDJS.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2133777131532677120",
+          "url": "https://pbs.twimg.com/media/HZyy_vLbcAAhJ0U.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2131765907802501168",
+        "text": "@aleabitoreddit Anduril. Not a close second",
+        "created_at": "Sat Dec 12 14:59:33 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "757776924659834881",
+          "name": "CJ",
+          "screen_name": "cmonbuddyreally",
+          "description": "",
+          "followers_count": 970,
+          "friends_count": 3194,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 31,
+          "reply_count": 0,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 20,
+        "favorite_count": 370,
+        "reply_count": 48,
+        "quote_count": 6
+      }
+    }
+  ]
+}
