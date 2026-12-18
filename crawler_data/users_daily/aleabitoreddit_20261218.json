@@ -2,14 +2,14 @@
   "user": {
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
-    "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070864,
+    "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "followers_count": 1070901,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261218",
-  "last_updated": "2026-12-18T14:55:25.266513",
-  "tweet_count": 2,
+  "last_updated": "2026-12-18T19:39:00.943442",
+  "tweet_count": 3,
   "tweets": [
     {
       "id": "2133777518586921295",
@@ -80,6 +80,21 @@
         "favorite_count": 916,
         "reply_count": 82,
         "quote_count": 25
+      }
+    },
+    {
+      "id": "2133945817891573762",
+      "text": "TBH not sure how $ANT is going to hold up in the long run anymore with Sergey Brin full porting $GOOGL's resources into RSI. \n\nAnd not listening to Dario's calls for his competition to \"Slow Down\"\n\nI think Google ultimately comes out on top",
+      "created_at": "Fri Dec 18 15:21:44 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 101,
+        "favorite_count": 2010,
+        "reply_count": 130,
+        "quote_count": 28
       }
     }
   ]
