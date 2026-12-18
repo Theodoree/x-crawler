@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Only on X, don’t trust fake accs\n\nAI/Semi Supply Chains Research\n\nNothing is investment advice. No paid promos; may trade/hold names disc, views my own.",
-    "followers_count": 1070841,
+    "followers_count": 1070864,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261218",
-  "last_updated": "2026-12-18T07:59:13.428370",
-  "tweet_count": 1,
+  "last_updated": "2026-12-18T14:55:25.266513",
+  "tweet_count": 2,
   "tweets": [
     {
       "id": "2133777518586921295",
@@ -59,6 +59,27 @@
         "favorite_count": 370,
         "reply_count": 48,
         "quote_count": 6
+      }
+    },
+    {
+      "id": "2133840917153079801",
+      "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+      "created_at": "Fri Dec 18 08:24:54 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133834931176706048",
+          "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 80,
+        "favorite_count": 916,
+        "reply_count": 82,
+        "quote_count": 25
       }
     }
   ]
