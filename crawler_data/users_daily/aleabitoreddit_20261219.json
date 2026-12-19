@@ -1,0 +1,37 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "followers_count": 1071004,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261219",
+  "last_updated": "2026-12-19T04:50:12.085919",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2134096226656370855",
+      "text": "物理 AI 时代真的来了\n\n中国的人形机器人居然能后空翻三周了, 这到底是怎么做到的??? https://t.co/AQgBH5f60x",
+      "created_at": "Sat Dec 19 01:19:24 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2134096113766682624",
+          "url": "https://video.twimg.com/amplify_video/2134096113766682624/vid/avc1/854x480/A--zVrYhY--DvhTY.mp4?tag=29",
+          "bitrate": 2176000
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 38,
+        "favorite_count": 662,
+        "reply_count": 132,
+        "quote_count": 27
+      }
+    }
+  ]
+}
