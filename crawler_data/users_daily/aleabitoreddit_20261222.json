@@ -1,0 +1,62 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Frontier AI Bottlenecks Discovery\n\n#2 most subscribed-to person on X (behind Elon, feels bad)\n\nNothing is advice. May trade/hold names disc, views my own",
+    "followers_count": 1071462,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261222",
+  "last_updated": "2026-12-22T11:17:20.049380",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2135280826011291827",
+      "text": "WT places an initial $5.8M purchase order for ~1 million 100mW InP lasers from $SIVE (assuming $5–7 ASP)!\n\nThe 100mW lasers are expected to go into multiple optical module manufacturers, and scale in volume over time. \n\nI really don't think markets know what's up and coming yet within this laser bottleneck... as:\n\n> projected demand expands to 4B+ annual units in 2031 (from 133M in 2025, per Trendforce) . \n\n> $SIVE, a ~$450M company, is expanding toward $1.5-$2B laser capacity revenue (~300M units of it/). \n\nand for scale, this order alone is ~85% of Siver's TTM photonics revenue, while .4% of the annual revenue capacity they're building toward. \n\nI think Sivers grows to become one of the largest multi-billion dollar merchant laser suppliers.",
+      "created_at": "Tue Dec 22 07:46:35 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2135280412125736960",
+          "url": "https://pbs.twimg.com/media/HaIKOLyasAA0aWy.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 63,
+        "favorite_count": 704,
+        "reply_count": 71,
+        "quote_count": 16
+      }
+    },
+    {
+      "id": "2135300813413355548",
+      "text": "Wow, Ibiden capacity is nearly sold out nearly through 2035.\n\nClose to an entire decade of demand visibility is insane, with $NVDA doing a lot of work.\n\nEven if aggregate AI capex moderates, we’ll see acceleration in certain upstream bottlenecks.\n\nUpstream supply chains > aggregate AI capex.",
+      "created_at": "Tue Dec 22 09:06:00 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2135300752252022784",
+          "url": "https://pbs.twimg.com/media/HaIcuIqbMAAphrI.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2135300752231051264",
+          "url": "https://pbs.twimg.com/media/HaIcuIlbMAAXM-H.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 37,
+        "favorite_count": 388,
+        "reply_count": 46,
+        "quote_count": 7
+      }
+    }
+  ]
+}
