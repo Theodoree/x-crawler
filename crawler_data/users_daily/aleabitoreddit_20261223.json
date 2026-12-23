@@ -1,0 +1,30 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "followers_count": 1071989,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261223",
+  "last_updated": "2026-12-23T07:01:07.862515",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2135565033598001509",
+      "text": "我现在都有点不敢公开分享中美前沿 AI 产业的新瓶颈了\n\n搞不好我今天刚发帖, 明天相关产品就上了出口管制清单哈哈",
+      "created_at": "Wed Dec 23 02:35:55 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 40,
+        "favorite_count": 1496,
+        "reply_count": 238,
+        "quote_count": 16
+      }
+    }
+  ]
+}
