@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
-    "followers_count": 1074059,
+    "followers_count": 1074108,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261226",
-  "last_updated": "2026-12-26T16:12:11.568355",
-  "tweet_count": 5,
+  "last_updated": "2026-12-26T20:44:54.196954",
+  "tweet_count": 6,
   "tweets": [
     {
       "id": "2136658940708729073",
@@ -196,6 +196,62 @@
         "favorite_count": 253,
         "reply_count": 26,
         "quote_count": 5
+      }
+    },
+    {
+      "id": "2136921672200679919",
+      "text": "Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.): \n\n- \"CW laser chips are currently in short supply, with overall demand exceeding supply.\" \n\n- \"Given the current shortage of laser chips, commercial procurement agreements alone make it difficult to secure stable production capacity over the long term\"\n\n- 3 of its 4 CW laser suppliers had supply limitations.\n\n- Insufficient laser availability could delay deliveries of over 10 million optical module\n\nFor their 4 suppliers: \n\n1. Supplier A: Overseas supplier expanding too slowly, losing share \n2. Supplier B: Deliveries declining since Q3 2026, no guaranteed 2027 supply\n3. Supplier C: Insufficient allocation to cover its entire 2027 requirements\n4. Suzhou Dingxin: Largest supplier, receiving strategic investment to secure priority allocation\n\nI'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and Taiwan's LandMark Optoelectronics.\"\n\nOrders primarily focused on 70mW and 100mW lasers.\n\nIn regards to Chinese laser landscape: \"Only a limited number of domestic manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"\n\nAnother disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).\n\nCIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.\n\nHeavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... \n\nand finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations). \n\nThere's additional incentives to accelerate the qualification + supply procurement from more merchant laser players. \n\nSource: CIG Shanghai disclosure, Shanghai Stock Exchange",
+      "created_at": "Sat Dec 26 20:26:43 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136914793286303744",
+          "url": "https://pbs.twimg.com/media/HafYrsEbgAA1tSY.png"
+        },
+        {
+          "type": "photo",
+          "id": "2136916471595016193",
+          "url": "https://pbs.twimg.com/media/HafaNYQaIAEJUau.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2133840917153079801",
+        "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet.",
+        "created_at": "Fri Dec 18 08:24:54 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2133834931176706048",
+            "url": "https://pbs.twimg.com/media/HZznkHobkAAXF6M.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+          "followers_count": 1074108,
+          "friends_count": 242,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 152,
+          "favorite_count": 1678,
+          "reply_count": 117,
+          "quote_count": 42
+        }
+      },
+      "stats": {
+        "retweet_count": 9,
+        "favorite_count": 74,
+        "reply_count": 10,
+        "quote_count": 0
       }
     }
   ]
