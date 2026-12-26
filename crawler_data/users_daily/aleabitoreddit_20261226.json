@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
-    "followers_count": 1073984,
+    "followers_count": 1074059,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261226",
-  "last_updated": "2026-12-26T09:41:11.320107",
-  "tweet_count": 4,
+  "last_updated": "2026-12-26T16:12:11.568355",
+  "tweet_count": 5,
   "tweets": [
     {
       "id": "2136658940708729073",
@@ -140,6 +140,62 @@
         "favorite_count": 85,
         "reply_count": 12,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2136817734407381110",
+      "text": "I'm sorry but can someone tell me why a cat litter company $MTX \n\nHappens to be America's only calcium metal producer? https://t.co/HGtmZFQH0u",
+      "created_at": "Sat Dec 26 13:33:42 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136816291759755264",
+          "url": "https://pbs.twimg.com/media/Had_GJSbkAAchoD.png"
+        },
+        {
+          "type": "photo",
+          "id": "2136816293521326080",
+          "url": "https://pbs.twimg.com/media/Had_GP2bAAAurSI.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2136729066099384785",
+        "text": "What is Japan even doing... I took a look at Citizen Watch (TYO: 7762). \n\nYes the Watch brand, and turns out they have so much random AI exposure: \n\n-> probe-pin processing machines have orders through March 2028, now not taking any new orders... companies using Citizens include: \n\n- Weinan Muwang (semi test probes)\n- Mokusei (IC sockets)\n- WILL (probe components for IC testing)\n- Takashima Sangyo (probe pins)\n\nand you had Sumitomo Electric buying 34 of their machines for optical connector applications.\n\nJust 2 months ago, they're now talking about liquid cooling demand for data centers. \n\nThen for physical AI:\n-> Precision shaft manufacturers identify using Citizens\n-> Robotic servo shafts manufacturers identify Citizens\n\nand from their website itself:  \"Our motors are used in the drive mechanisms of the robot's finger and arm joints.\"\n\nNo positions since I don't want to own a watch brand\n\nBut what",
+        "created_at": "Sat Dec 26 07:41:22 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2136728009176707073",
+            "url": "https://pbs.twimg.com/media/HacuzbCa8AEkLeL.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+          "followers_count": 1074059,
+          "friends_count": 242,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 40,
+          "favorite_count": 482,
+          "reply_count": 48,
+          "quote_count": 16
+        }
+      },
+      "stats": {
+        "retweet_count": 10,
+        "favorite_count": 253,
+        "reply_count": 26,
+        "quote_count": 5
       }
     }
   ]
