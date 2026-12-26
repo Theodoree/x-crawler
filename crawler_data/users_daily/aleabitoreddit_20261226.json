@@ -1,0 +1,146 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "followers_count": 1073984,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261226",
+  "last_updated": "2026-12-26T09:41:11.320107",
+  "tweet_count": 4,
+  "tweets": [
+    {
+      "id": "2136658940708729073",
+      "text": "The AI agent Serenities have been everywhere recently on X! \n\nI'm glad people are using it for robotics and others, since the same framework can be applied elsewhere. \n\nTwo more nuances are around timelines + ASPs: \n\n- If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE, Lightmatter + optical I/O companies might use 3, others 1:1\n\nAnd optical engines go from ~0 in 2026 -> ~3.4M in 2027 -> ~ 62.9M in 2028. \n\nCPO/NPO FAU demand might be +2,596%  Y/Y between 2027 and 2028 if we have a theoretical 1.5 on average (yes there's nuance between detachable vs others). \n\nThen if announced capacity expansion across names like Foci, TFC, Largan, Senko, Shija, and others doesn't expand faster than demand, you get a bottleneck in a future year (eg. 2028) + possible price premiums.\n\nIf you look at Shija' 12M capacity coming online, it looks like flooding, but only 600k incremental units comes online 2028; and majority comes online 2030+, so you likely won't see supply come online in time. \n\nSame thing with JX \"10x expansion\", it takes like 5Y and likely won't come online to ease InP substrate demand by the time scale up takes off. \n\nOne chokepoint can grow 1000% Y/Y while the overall sector like AI Servers can be revised down -8%. So no it's not over for every AI name like retail/market noise, but there's tremendous volatility in between. \n\nAnother one is around ASPs, especially for humanoid markets: \n\nSome projections I've seen between 2026-2030 were:\n\n- Planetary roller screw (-79% ASP)\n- Linear actuator (-68% ASP)\n- Torque motor (-55% ASP)\n- Harmonic reducer (-49% ASP)\n- Force sensor (-49% ASP)\n- Planetary reducer (-49% ASP)\n- Rotary actuator (-49% ASP)\n\nSo if pricing gets nuked, a lot of profitability and winners in humanoid markets becomes more selective over a long horizon, especially with Western substitution pricing. \n\nThan say MLCCs or InP substrates getting hiked Y/Y. \n\nAnyway, timeframes, pricing, and nuances are important, excited to see how of things play out as we approach 2027.",
+      "created_at": "Sat Dec 26 03:02:43 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2136457301129355508",
+        "text": "@aleabitoreddit Merry Christmas! Learned a lot from you. I even built an analyst agent based on your methodology. I used it in different supply chain in different industries. Got some good catches.",
+        "created_at": "Fri Dec 25 13:41:28 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "993831140631826432",
+          "name": "CzW_OneManHedgeFund",
+          "screen_name": "CzWolfgang",
+          "description": "A global investment professional with 18+ years experiences. Actively pivoting toward public equity market with my primary market insights.",
+          "followers_count": 44,
+          "friends_count": 100,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 3,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 15,
+        "favorite_count": 228,
+        "reply_count": 28,
+        "quote_count": 11
+      }
+    },
+    {
+      "id": "2136689863915397573",
+      "text": "Jensen's revenge arc on $ANT is beginning:\n\n-> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out\n\n-> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language\n\n-> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training.\n\nI did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. \n\nAnd we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. \n\nSo we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing.",
+      "created_at": "Sat Dec 26 05:05:35 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136687764515196928",
+          "url": "https://pbs.twimg.com/media/HacKM3_aEAAhN_Q.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 158,
+        "favorite_count": 1824,
+        "reply_count": 153,
+        "quote_count": 53
+      }
+    },
+    {
+      "id": "2136729066099384785",
+      "text": "What is Japan even doing... I took a look at Citizen Watch (TYO: 7762). \n\nYes the Watch brand, and turns out they have so much random AI exposure: \n\n-> probe-pin processing machines have orders through March 2028, now not taking any new orders... companies using Citizens include: \n\n- Weinan Muwang (semi test probes)\n- Mokusei (IC sockets)\n- WILL (probe components for IC testing)\n- Takashima Sangyo (probe pins)\n\nand you had Sumitomo Electric buying 34 of their machines for optical connector applications.\n\nJust 2 months ago, they're now talking about liquid cooling demand for data centers. \n\nThen for physical AI:\n-> Precision shaft manufacturers identify using Citizens\n-> Robotic servo shafts manufacturers identify Citizens\n\nand from their website itself:  \"Our motors are used in the drive mechanisms of the robot's finger and arm joints.\"\n\nNo positions since I don't want to own a watch brand\n\nBut what",
+      "created_at": "Sat Dec 26 07:41:22 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136728009176707073",
+          "url": "https://pbs.twimg.com/media/HacuzbCa8AEkLeL.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 18,
+        "favorite_count": 247,
+        "reply_count": 34,
+        "quote_count": 8
+      }
+    },
+    {
+      "id": "2136753900489441724",
+      "text": "I think the Space bottleneck theme is a major one that's relatively undiscovered. \n\nAs a teaser for my 2027 discovery list (I'll share later in January)...  I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum bottleneck.\n\n3 days later Bloomberg/Digitimes confirmed my thesis with Elon exploring an acqusition...\n\nAnd the stock subsequently shot up ~+70% since that post. \n\nThere's going to be many more winners within the launch to satellite theme. \n\n(Also does anyone know how hard it is to get a tour of  $RKLB rockets in New Zealand?)",
+      "created_at": "Sat Dec 26 09:20:03 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136753163747414016",
+          "url": "https://pbs.twimg.com/media/HadFrnHbUAA4rtw.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2136753382539112448",
+          "url": "https://pbs.twimg.com/media/HadF4WLbsAAmALx.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2136650760909959354",
+        "text": "Name me a better 2027 stock for these categories than:\nSemiconductors: $AMD\nDatacenters: $IREN  \nFinTech: $SOFI \nHealthcare: $HIMS\nSpace: $ASTS",
+        "created_at": "Sat Dec 26 02:30:13 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1920411699334574081",
+          "name": "YodaStocks",
+          "screen_name": "YodaStockInvest",
+          "description": "📈 Growth Stock Investor | 23 yo with $150k+ portfolio (ATH 260k)\n💉 Med student sharing my investing journey\n🤝 Inquiries: yodastocksx@gmail.com",
+          "followers_count": 21651,
+          "friends_count": 519,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 50,
+          "reply_count": 11,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 85,
+        "reply_count": 12,
+        "quote_count": 0
+      }
+    }
+  ]
+}
