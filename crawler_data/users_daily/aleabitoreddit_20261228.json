@@ -1,0 +1,87 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "followers_count": 1074660,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261228",
+  "last_updated": "2026-12-28T16:09:17.320349",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2137452446360457440",
+      "text": "Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE",
+      "created_at": "Mon Dec 28 07:35:49 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2137452438525517825",
+          "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 568,
+        "reply_count": 55,
+        "quote_count": 14
+      }
+    },
+    {
+      "id": "2137472994540970371",
+      "text": "So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?\n\n1. $S.TO: \"Cuba's largest foreign investor\" with lot of distressed nickel, cobalt and electricity assets.\n2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: \n\nSherritt owns distressed Cuban exposure through nickel, cobalt and electricity assets. eg: \n\n- 50% of the Moa nickel-cobalt JV (finished cobalt prod was = to ~34% of ~US cobalt consumption in 2025)\n- 1/3 of Energas, 506 MW of installed electricity generation capacity\n\nWith $SEB (infrastructure serving Cuba) for shipping routes, you have: \n\nFrom January–October 2026 they had 99.95% disparity: \n- $1.307B exports to Cuba in 2026\n- $600k back. \n\nNormalizing two-way trade and returning cargo capacity (that was typically embargoed) could unlock revenue for shipping routes. \n\n3. $MTZ: Electrical grid reconstruction\n\nFounded by Cuban exile leader, signed agreements to help the reconstruction of Venezuela's electric system.\n\n Chairman discussing often discussing rebuilding Cuba, so there might be renewed revenue contracts after regime change. \n\n4. $NCLH: Potential reopening of Cuba to American cruise tourism.\n\nEveryone likes cruise ships, and there's a lot of jokes on X already about American tourists visiting. \n\n5. $XOM, $CVX - for potential ~4.1B barrels of offshore oil\n\nI just do this thought exercise for fun, some of these have heavily dilution risk, not advice. \n\nThe biggest things the embargo blocks are American tourism, Cuban cigars, and nickel and cobalt apparently. \n\nI'm sure most people are looking at Cuban cigars for fun now.",
+      "created_at": "Mon Dec 28 08:57:28 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2137472307920818176",
+          "url": "https://pbs.twimg.com/media/HanTvT7a0AAsUa6.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2137452446360457440",
+        "text": "Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE",
+        "created_at": "Mon Dec 28 07:35:49 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2137452438525517825",
+            "url": "https://pbs.twimg.com/media/HanBqwqbIAEK4OT.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1940360837547565056",
+          "name": "Serenity",
+          "screen_name": "aleabitoreddit",
+          "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+          "followers_count": 1074660,
+          "friends_count": 242,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 22,
+          "favorite_count": 568,
+          "reply_count": 55,
+          "quote_count": 14
+        }
+      },
+      "stats": {
+        "retweet_count": 30,
+        "favorite_count": 468,
+        "reply_count": 48,
+        "quote_count": 13
+      }
+    }
+  ]
+}
