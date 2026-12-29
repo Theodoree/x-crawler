@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Yes, I'm that person known for weird AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
-    "followers_count": 1074660,
+    "followers_count": 1074699,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261228",
-  "last_updated": "2026-12-28T16:09:17.320349",
-  "tweet_count": 2,
+  "last_updated": "2026-12-29T00:55:26.781898",
+  "tweet_count": 3,
   "tweets": [
     {
       "id": "2137452446360457440",
@@ -81,6 +81,21 @@
         "favorite_count": 468,
         "reply_count": 48,
         "quote_count": 13
+      }
+    },
+    {
+      "id": "2137587009795621143",
+      "text": "Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:\n\n- 800G optical transceiver ASPs hiked: +10%\n- 1.6T ASPs hiked: +25% to 30%\n\nfrom some module manufactures (source: Shanghai Securities News). \n\nThose hikes are pretty big... especially when everyone's modeling in transceiver prices dropping over time. \n\n$MRVL and $AVGO DSPs were cited a current bottlenecks (Marvell 60–70% share, Broadcom 20-30% for high-end DSP markets). \n\nFor DSP shortages, $AAOI  gave some clarity and that DSP bottlenecks would resolve dramatically Q1-Q2 next year. \n\nStating \"customer willingness to qualify additional suppliers\" + that there would be more DSPs suppliers outside of the 2 currently.  \n\nUpstream laser shortages like Furukawa, $SIVE appear to be the most structurally durable multi-year bottleneck here; Cambridge this week cited 3/4 laser vendors insufficient laser availability.\n\nAnd then the urgent need to take equity state in new laser companies to prevent optical module delivery delays for 2027, 2028, 2029, etc. \n\nJust educational for 6 major components:\n- DSP\n- Driver\n- TIA \n- PD (Photodetector)\n- Lasers/modulators (I like lasers the most)\n- MCU/PMIC: Microcontrollers and power management integrated circuits\n\n- \"Due to component shortages, manufacturers have had to prioritize deliveries to major customers. This has affected distribution channels, driving up prices for urgent orders.\n\nAdditional empahsis on this statement:\n\n\"Despite some cloud service providers revising their capital expenditure forecasts downward, demand for optical transceivers continues to grow\"\n\nI'm sure EOY tax harvesting dynamics + indiscriminate thematic selloff influences things a bit more \n\nBut I wonder when markets will realize optical demand looks parabolic in the face of overall AI capex projections moderating.",
+      "created_at": "Mon Dec 28 16:30:32 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 77,
+        "favorite_count": 814,
+        "reply_count": 64,
+        "quote_count": 26
       }
     }
   ]
