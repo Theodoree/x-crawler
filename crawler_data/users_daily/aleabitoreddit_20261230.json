@@ -1,0 +1,36 @@
+{
+  "user": {
+    "screen_name": "aleabitoreddit",
+    "name": "Serenity",
+    "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
+    "followers_count": 1074924,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261230",
+  "last_updated": "2026-12-30T13:59:51.106505",
+  "tweet_count": 1,
+  "tweets": [
+    {
+      "id": "2138245236954448308",
+      "text": "It's fun when foreign institutions pick up on names like $AXTI, Rasa, $SIVE, and others that you did discovery on earlier! \n\nSo the fun thing was: apparently 4 inch InP substrates quotes rose 52.8% this past week alone. \n\n\"3-inch and 4-inch substrate prices rise significantly as expectations of escalating US-China export controls amplify scarcity premiums\"\n\nNovember 20: ¥7,125  \nDecember 18: ¥7,200  \nDecember 25: ¥11,000 ???\n\n3-inch substrates jumped 25.3% that same week.\n\nThe funniest irony is that: $AXTI could largely benefit from the same geopolitical risk that markets are discounting it for (if permitting + pricing holds). \n\nThis was just a read through, AXT pricing is probably slightly different but directionally aligned; YTD 4-n substrate increase was 155.5%, so last week alone was a major jump. (cited source was SMM) \n\n$SIVE was also getting discussed alongside Yuanjie, which I found hilarious in the report; probably because they're coming online with so much merchant laser capacity.  \n\n (source: Huafu Securities Dec 27th report)",
+      "created_at": "Wed Dec 30 12:06:05 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2138243699519954944",
+          "url": "https://pbs.twimg.com/media/HayRUNkaoAAYcLl.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 316,
+        "reply_count": 46,
+        "quote_count": 14
+      }
+    }
+  ]
+}
