@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
-    "followers_count": 1074896,
+    "followers_count": 1074889,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261231",
-  "last_updated": "2026-12-31T17:47:37.232474",
-  "tweet_count": 2,
+  "last_updated": "2026-12-31T23:23:02.232727",
+  "tweet_count": 3,
   "tweets": [
     {
       "id": "2138599913999237257",
@@ -93,6 +93,28 @@
         "favorite_count": 517,
         "reply_count": 61,
         "quote_count": 19
+      }
+    },
+    {
+      "id": "2138758863335891380",
+      "text": "Woahh let's goo $TSLA and Elon Musk! \n\nSuper cool to see US humanoids playing soccer.  https://t.co/IvxOH65HiW",
+      "created_at": "Thu Dec 31 22:07:03 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "video",
+          "id": "2138682827625390080",
+          "url": "https://video.twimg.com/amplify_video/2138682827625390080/vid/avc1/3840x2026/n6ipOiHRrsQvpHvx.mp4?tag=29",
+          "bitrate": 25128000
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 15,
+        "favorite_count": 321,
+        "reply_count": 32,
+        "quote_count": 6
       }
     }
   ]
