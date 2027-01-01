@@ -3,13 +3,13 @@
     "screen_name": "aleabitoreddit",
     "name": "Serenity",
     "description": "Yes, I'm that person famous for AI Bottleneck Discovery. \n\n#1 on X worldwide by subscribers in 2026!\n\nNothing is advice. May trade/hold names disc",
-    "followers_count": 1074879,
+    "followers_count": 1074920,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20270101",
-  "last_updated": "2027-01-01T06:21:43.391896",
-  "tweet_count": 1,
+  "last_updated": "2027-01-01T15:43:20.778163",
+  "tweet_count": 2,
   "tweets": [
     {
       "id": "2138853315530420652",
@@ -62,6 +62,32 @@
         "favorite_count": 519,
         "reply_count": 109,
         "quote_count": 13
+      }
+    },
+    {
+      "id": "2138948379950682541",
+      "text": "Apparently they interviewed a bunch of Japanese industry executives from Shin-Etsu to Tokyo Electron!\n\nFor their #1 favorite stock of 2027. \n\nThe Number 1 Shared Name was:\n\n1. Itochu Corporation (8001): 8 shared votes. \n\nApparently they own a bunch of random stuff from Familymart, metals/minerals, finance, textiles, so like your typical Japanese conglomerate. \n\n2. Fanuc (6954): 6 common votes\n\nLot of robotics exposure here\n\n3. Hitachi (6501), MUFG (8306), Shin-Etsu (4063), Tokyo Electron (8035), and Fujifilm (4901): 5 way tie at 5 votes\n\nHilariously I backtested this:\n\nThe standout performer was Shin-Etsu president where his equal weighted track record is +203.6% cumulative over 2 years. \n\nThe 1st choice collective backtest kinda underperformed the index at+36.8% (cumulative). \n\nShin-Etsu president's picks this year was:\n\n#1 Kioxia \n\nVery interesting survey. What's your favorite 5 ideas for 2027?",
+      "created_at": "Fri Jan 01 10:40:08 +0000 2027",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2138943699648389120",
+          "url": "https://pbs.twimg.com/media/Ha8N9lQaIAATgop.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2138943824479342592",
+          "url": "https://pbs.twimg.com/media/Ha8OE2SbUAAnaJB.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 30,
+        "favorite_count": 431,
+        "reply_count": 32,
+        "quote_count": 8
       }
     }
   ]
